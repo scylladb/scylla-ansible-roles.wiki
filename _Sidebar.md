@@ -12,3 +12,4 @@
 - [Replace Nodes](Replace-Nodes)
 - [Upgrade Nodes](Upgrade-Nodes)
 - [Rolling restart](Rolling-restart)
+- [Update Cluster Config](Update-Cluster-Config)

@@ -16,3 +16,4 @@ Ansible roles for deploying and managing ScyllaDB clusters.
 - [Replace Nodes](Replace-Nodes) - Replace a failed node
 - [Upgrade Nodes](Upgrade-Nodes) - Upgrade ScyllaDB version
 - [Rolling Restart](Rolling-restart) - Perform rolling restart of cluster nodes
+- [Update Cluster Config](Update-Cluster-Config) - Update configuration on a live cluster
